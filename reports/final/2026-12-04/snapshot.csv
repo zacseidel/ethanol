@@ -1,0 +1,154 @@
+report_date,market_data_as_of,entity_type,category,ticker,name,horizon_months,price_return,rank,overall_rank,within_category_rank,market_cap,market_cap_coverage,price_date
+2026-12-04,2026-12-03,category,Logistics,,Logistics,3,0.050604605701,1,,,364623969226,1,2026-12-03
+2026-12-04,2026-12-03,category,Advanced biofuels and SAF,,Advanced biofuels and SAF,3,0.0178811121764,2,,,401724108874,1,2026-08-12
+2026-12-04,2026-12-03,category,"Fuel blending, refining, and retail",,"Fuel blending, refining, and retail",3,-0.0382634008376,3,,,347384051049,1,2026-12-03
+2026-12-04,2026-12-03,category,"Wet milling, ingredients, and co-products",,"Wet milling, ingredients, and co-products",3,-0.0575321929574,4,,,80925691919.4,1,2026-12-03
+2026-12-04,2026-12-03,category,U.S. ethanol and process technology,,U.S. ethanol and process technology,3,-0.0843697372535,5,,,131704694353,1,2026-08-12
+2026-12-04,2026-12-03,category,"Crop inputs, equipment, and irrigation",,"Crop inputs, equipment, and irrigation",3,-0.0873627202004,6,,,266896616445,1,2026-08-12
+2026-12-04,2026-12-03,category,International ethanol,,International ethanol,3,-0.133665824944,7,,,3684903276.52,1,2026-09-18
+2026-12-04,2026-12-03,category,Grain origination and agribusiness,,Grain origination and agribusiness,3,-0.214825892422,8,,,51762989197.6,1,2026-12-03
+2026-12-04,2026-12-03,category,"Fuel blending, refining, and retail",,"Fuel blending, refining, and retail",12,0.85515840768,1,,,347384051049,1,2026-12-03
+2026-12-04,2026-12-03,category,U.S. ethanol and process technology,,U.S. ethanol and process technology,12,0.789077041273,2,,,131704694353,1,2026-08-12
+2026-12-04,2026-12-03,category,Advanced biofuels and SAF,,Advanced biofuels and SAF,12,0.394522527256,3,,,401724108874,1,2026-08-12
+2026-12-04,2026-12-03,category,Logistics,,Logistics,12,0.321732264497,4,,,364623969226,1,2026-12-03
+2026-12-04,2026-12-03,category,"Crop inputs, equipment, and irrigation",,"Crop inputs, equipment, and irrigation",12,0.297804295187,5,,,266896616445,1,2026-08-12
+2026-12-04,2026-12-03,category,"Wet milling, ingredients, and co-products",,"Wet milling, ingredients, and co-products",12,0.0861679527214,6,,,80925691919.4,1,2026-12-03
+2026-12-04,2026-12-03,category,Grain origination and agribusiness,,Grain origination and agribusiness,12,0.072728254155,7,,,51762989197.6,1,2026-12-03
+2026-12-04,2026-12-03,category,International ethanol,,International ethanol,12,-0.347376293858,8,,,3684903276.52,1,2026-09-18
+2026-12-04,2026-12-03,category,U.S. ethanol and process technology,,U.S. ethanol and process technology,24,1.28938462923,1,,,131704694353,1,2026-08-12
+2026-12-04,2026-12-03,category,"Fuel blending, refining, and retail",,"Fuel blending, refining, and retail",24,1.26762903734,2,,,347384051049,1,2026-12-03
+2026-12-04,2026-12-03,category,"Crop inputs, equipment, and irrigation",,"Crop inputs, equipment, and irrigation",24,0.358374664865,3,,,266896616445,1,2026-08-12
+2026-12-04,2026-12-03,category,Advanced biofuels and SAF,,Advanced biofuels and SAF,24,0.341144517433,4,,,401724108874,1,2026-08-12
+2026-12-04,2026-12-03,category,Logistics,,Logistics,24,0.325899451013,5,,,364623969226,1,2026-12-03
+2026-12-04,2026-12-03,category,Grain origination and agribusiness,,Grain origination and agribusiness,24,0.209100833284,6,,,51762989197.6,1,2026-12-03
+2026-12-04,2026-12-03,category,"Wet milling, ingredients, and co-products",,"Wet milling, ingredients, and co-products",24,0.149644218051,7,,,80925691919.4,0.840777974557,2026-12-03
+2026-12-04,2026-12-03,category,International ethanol,,International ethanol,24,-0.466438926742,8,,,3684903276.52,1,2026-09-18
+2026-12-04,2026-12-03,stock,Advanced biofuels and SAF,CVX,Chevron,3,0.0178811121764,1,7,1,401724108874,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",BASFY,BASF,3,0,1,8,1,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",BAYRY,Bayer,3,0,1,8,1,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",YARIY,Yara International,3,0,1,8,1,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",PSX,Phillips 66,3,-0.0151319142264,1,13,1,95501416388.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,ADM,Archer Daniels Midland,3,-0.205413071741,1,32,1,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,International ethanol,CSAN,Cosan,3,-0.051724137931,1,19,1,2504672704.64,1,2026-09-18
+2026-12-04,2026-12-03,stock,Logistics,GATX,GATX,3,0.0964011004435,1,2,1,6638178543.89,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,NVZMY,Novonesis,3,0,1,8,1,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",TSN,Tyson Foods,3,0.218980941268,1,1,1,22136063165.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,Advanced biofuels and SAF,NTOIY,Neste,3,0,2,8,2,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",MUSA,Murphy USA,3,-0.0174838167133,2,14,2,9320007201.96,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,BG,Bunge,3,-0.219695055176,2,35,2,17905879231,1,2026-12-03
+2026-12-04,2026-12-03,stock,International ethanol,AGRO,Adecoagro,3,-0.307561597281,2,37,2,1180230571.88,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,TRN,Trinity Industries,3,0.0893361581921,2,3,2,2299452671.62,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,VLO,Valero Energy,3,-0.0373867069486,2,17,2,95852568280,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",JBS,JBS,3,-0.0299309286262,2,15,2,12885152577.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",MPC,Marathon Petroleum,3,-0.0337361789663,3,16,3,101795453201,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,ANDE,The Andersons,3,-0.350165921223,3,38,3,1599307132.87,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,CSX,CSX,3,0.0661809350334,3,4,3,94621630119.3,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,REX,REX American Resources,3,-0.137964302943,3,26,3,1174417656,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",INGR,Ingredion,3,-0.131246296662,3,24,3,5600895416.96,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",DE,Deere,3,-0.0399982697216,4,18,4,173840984387,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",VLO,Valero Energy,3,-0.0373867069486,4,17,4,95852568280,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,CP,Canadian Pacific Kansas City,3,0.0480349344978,4,5,4,81059892862.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,ADM,Archer Daniels Midland,3,-0.205413071741,4,32,4,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",ADM,Archer Daniels Midland,3,-0.205413071741,4,32,4,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",VMI,Valmont Industries,3,-0.0812320857392,5,21,5,7865550534.95,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",CASY,Casey's General Stores,3,-0.0601780211351,5,20,5,25822959877.9,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,UNP,Union Pacific,3,0.0426075547269,5,6,5,178809950174,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,GPRE,Green Plains,3,-0.219417475728,5,34,5,820598450.56,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",DAR,Darling Ingredients,3,-0.218285013039,5,33,5,8045777925.45,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CF,CF Industries,3,-0.0983127109111,6,22,6,16632594380.7,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",DINO,HF Sinclair,3,-0.13300445878,6,25,6,15342738305,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,GBX,Greenbrier,3,-0.140776699029,6,27,6,1194864853.86,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,ANDE,The Andersons,3,-0.350165921223,6,38,6,1599307132.87,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",NTR,Nutrien,3,-0.128476154524,7,23,7,31254695348.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",SUN,Sunoco LP,3,-0.143121693122,7,29,7,,0,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CNH,CNH Industrial,3,-0.141666666667,8,28,8,18049714300.3,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",CVI,CVR Energy,3,-0.285842696629,8,36,8,3748907794.72,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",MOS,Mosaic,3,-0.153578336557,9,30,9,6335819844.15,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",AGCO,AGCO,3,-0.203223388306,10,31,10,7338437369.05,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CTVA,Corteva,3,-0.905645344867,11,39,11,5578820280,1,2026-12-03
+2026-12-04,2026-12-03,stock,Advanced biofuels and SAF,NTOIY,Neste,12,0.689175769613,1,5,1,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CF,CF Industries,12,0.49869126262,1,6,1,16632594380.7,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",VLO,Valero Energy,12,1.03978279508,1,1,1,95852568280,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,ADM,Archer Daniels Midland,12,0.132580862534,1,23,1,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,International ethanol,AGRO,Adecoagro,12,-0.0332147093713,1,31,1,1180230571.88,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,CSX,CSX,12,0.456053067993,1,7,1,94621630119.3,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,VLO,Valero Energy,12,1.03978279508,1,1,1,95852568280,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",DAR,Darling Ingredients,12,0.394254445964,1,10,1,8045777925.45,1,2026-12-03
+2026-12-04,2026-12-03,stock,Advanced biofuels and SAF,CVX,Chevron,12,0.394522527256,2,9,2,401724108874,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",BAYRY,Bayer,12,0.42374616172,2,8,2,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",MPC,Marathon Petroleum,12,0.976229292664,2,2,2,101795453201,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,BG,Bunge,12,-0.018646043013,2,30,2,17905879231,1,2026-12-03
+2026-12-04,2026-12-03,stock,International ethanol,CSAN,Cosan,12,-0.495412844037,2,38,2,2504672704.64,1,2026-09-18
+2026-12-04,2026-12-03,stock,Logistics,CP,Canadian Pacific Kansas City,12,0.298174442191,2,13,2,81059892862.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,GPRE,Green Plains,12,0.168604651163,2,20,2,820598450.56,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",ADM,Archer Daniels Midland,12,0.132580862534,2,23,2,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",DE,Deere,12,0.378361592448,3,11,3,173840984387,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",DINO,HF Sinclair,12,0.813653502679,3,3,3,15342738305,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,ANDE,The Andersons,12,-0.11146182679,3,34,3,1599307132.87,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,UNP,Union Pacific,12,0.272535715791,3,14,3,178809950174,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,ADM,Archer Daniels Midland,12,0.132580862534,3,23,3,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",TSN,Tyson Foods,12,0.11649447809,3,25,3,22136063165.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CNH,CNH Industrial,12,0.305174234424,4,12,4,18049714300.3,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",PSX,Phillips 66,12,0.801965284751,4,4,4,95501416388.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,GATX,GATX,12,0.185095278553,4,18,4,6638178543.89,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,NVZMY,Novonesis,12,0.0294777314963,4,27,4,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",JBS,JBS,12,-0.155644622578,4,35,4,12885152577.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",BASFY,BASF,12,0.181234963913,5,19,5,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",MUSA,Murphy USA,12,0.262286432161,5,15,5,9320007201.96,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,TRN,Trinity Industries,12,0.116539992761,5,24,5,2299452671.62,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,REX,REX American Resources,12,0.0191046478472,5,28,5,1174417656,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",INGR,Ingredion,12,-0.187269031781,5,36,5,5600895416.96,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",YARIY,Yara International,12,0.168421052632,6,21,6,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",CASY,Casey's General Stores,12,0.26181301607,6,16,6,25822959877.9,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,GBX,Greenbrier,12,-0.200817028596,6,37,6,1194864853.86,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,ANDE,The Andersons,12,-0.11146182679,6,34,6,1599307132.87,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",NTR,Nutrien,12,0.153372189842,7,22,7,31254695348.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",SUN,Sunoco LP,12,0.186664224217,7,17,7,,0,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",VMI,Valmont Industries,12,0.0688913589793,8,26,8,7865550534.95,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",CVI,CVR Energy,12,-0.0669406928949,8,32,8,3748907794.72,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",AGCO,AGCO,12,0.00472634464505,9,29,9,7338437369.05,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",MOS,Mosaic,12,-0.0921161825726,10,33,10,6335819844.15,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CTVA,Corteva,12,-0.874943430382,11,39,11,5578820280,1,2026-12-03
+2026-12-04,2026-12-03,stock,Advanced biofuels and SAF,NTOIY,Neste,24,1.36908077994,1,4,1,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",BAYRY,Bayer,24,1.76815920398,1,1,1,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",VLO,Valero Energy,24,1.66174386515,1,2,1,95852568280,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,ADM,Archer Daniels Midland,24,0.298628549353,1,17,1,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,International ethanol,AGRO,Adecoagro,24,-0.234741784038,1,34,1,1180230571.88,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,CSX,CSX,24,0.492351274788,1,11,1,94621630119.3,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,VLO,Valero Energy,24,1.66174386515,1,2,1,95852568280,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",DAR,Darling Ingredients,24,0.394636015326,1,14,1,8045777925.45,1,2026-12-03
+2026-12-04,2026-12-03,stock,Advanced biofuels and SAF,CVX,Chevron,24,0.341144517433,2,15,2,401724108874,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",YARIY,Yara International,24,0.524725274725,2,10,2,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",MPC,Marathon Petroleum,24,1.49853723404,2,3,2,101795453201,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,BG,Bunge,24,0.0701247689464,2,26,2,17905879231,1,2026-12-03
+2026-12-04,2026-12-03,stock,International ethanol,CSAN,Cosan,24,-0.575617283951,2,37,2,2504672704.64,1,2026-09-18
+2026-12-04,2026-12-03,stock,Logistics,UNP,Union Pacific,24,0.284936170213,2,19,2,178809950174,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,REX,REX American Resources,24,0.716206482593,2,8,2,1174417656,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",ADM,Archer Daniels Midland,24,0.298628549353,2,17,2,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",DE,Deere,24,0.459233770219,3,12,3,173840984387,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",DINO,HF Sinclair,24,1.30027686886,3,5,3,15342738305,1,2026-12-03
+2026-12-04,2026-12-03,stock,Grain origination and agribusiness,ANDE,The Andersons,24,-0.0406815761448,3,30,3,1599307132.87,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,CP,Canadian Pacific Kansas City,24,0.257367387033,3,21,3,81059892862.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,ADM,Archer Daniels Midland,24,0.298628549353,3,17,3,32257802833.8,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",TSN,Tyson Foods,24,-0.0146203427134,3,29,3,22136063165.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",NTR,Nutrien,24,0.441415192508,4,13,4,31254695348.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",PSX,Phillips 66,24,0.923660030628,4,6,4,95501416388.5,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,GATX,GATX,24,0.208789848344,4,22,4,6638178543.89,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,GPRE,Green Plains,24,0.154066985646,4,24,4,820598450.56,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",INGR,Ingredion,24,-0.41113863043,4,35,4,5600895416.96,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CF,CF Industries,24,0.314098360656,5,16,5,16632594380.7,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",CVI,CVR Energy,24,0.724362452523,5,7,5,3748907794.72,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,TRN,Trinity Industries,24,-0.17820990943,5,32,5,2299452671.62,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,NVZMY,Novonesis,24,0.100154083205,5,25,5,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",BASFY,BASF,24,0.289842381786,6,18,6,,0,2026-08-12
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",CASY,Casey's General Stores,24,0.709093970224,6,9,6,25822959877.9,1,2026-12-03
+2026-12-04,2026-12-03,stock,Logistics,GBX,Greenbrier,24,-0.455384615385,6,36,6,1194864853.86,1,2026-12-03
+2026-12-04,2026-12-03,stock,U.S. ethanol and process technology,ANDE,The Andersons,24,-0.0406815761448,6,30,6,1599307132.87,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",VMI,Valmont Industries,24,0.26468822369,7,20,7,7865550534.95,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",SUN,Sunoco LP,24,0.183412495433,7,23,7,,0,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",AGCO,AGCO,24,0.0689932615911,8,27,8,7338437369.05,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Fuel blending, refining, and retail",MUSA,Murphy USA,24,-0.0707838567677,8,31,8,9320007201.96,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CNH,CNH Industrial,24,0.00980392156863,9,28,9,18049714300.3,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",MOS,Mosaic,24,-0.181137724551,10,33,10,6335819844.15,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Crop inputs, equipment, and irrigation",CTVA,Corteva,24,-0.864476050351,11,38,11,5578820280,1,2026-12-03
+2026-12-04,2026-12-03,stock,"Wet milling, ingredients, and co-products",JBS,JBS,24,,,,,12885152577.8,0,2026-12-03
