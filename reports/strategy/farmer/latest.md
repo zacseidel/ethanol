@@ -1,120 +1,117 @@
 # Farmer Corn Brief
-## Week of December 4, 2026
+## Week of December 11, 2026
 
 ## Where we are
 
-USDA’s November balance sheet remains the crop regime: **15.893 billion bushels at 179.6 bushels per acre**, with projected 2026/27 ending stocks of **1.758 billion bushels**. Nebraska remains at **184 bushels per acre and 1.768 billion bushels**. No new production estimate arrived this week. ([USDA WAOB, *WASDE-677*, November 10, 2026](https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf); [USDA NASS, *Crop Production*, November 10, 2026](https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf)) ([esmis.nal.usda.gov](https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf))
+USDA’s December balance sheet is now the controlling corn regime. Production remains **15.893 billion bushels at 179.6 bushels per acre**, but projected 2026/27 exports fell **100 million bushels to 3.175 billion**. Ending stocks increased by the same amount to **1.858 billion bushels**, an **11.5% stocks-to-use ratio**. Ethanol use remained at 5.650 billion bushels. Nebraska remains estimated at **184 bushels per acre and 1.768 billion bushels**. ([USDA WAOB, *WASDE-678*, December 10, 2026](https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf); [USDA NASS, *Crop Production*, November 10, 2026](https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf)) ([usda.gov](https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf))
 
-Harvest is effectively complete. The United States reached **97%**, two points behind average. Nebraska reached **96%**, three points behind average. The remaining corn is a local logistics issue, not meaningful new evidence on national yield. USDA’s final 2026 crop estimate will be published January 12. ([USDA NASS, *Crop Progress*, November 30, 2026](https://esmis.nal.usda.gov/sites/default/release-files/796172/prog4826.pdf)) ([esmis.nal.usda.gov](https://esmis.nal.usda.gov/sites/default/release-files/796172/prog4826.pdf#page=1))
+Harvest is over for marketing purposes. USDA’s final weekly report put Nebraska at **96% harvested** and the 18 reporting states at **97%** as of November 29. The next national production decision comes with the January 12 annual Crop Production Summary. ([USDA NASS, *Crop Progress*, November 30, 2026](https://esmis.nal.usda.gov/sites/default/release-files/796172/prog4826.pdf)) ([esmis.nal.usda.gov](https://esmis.nal.usda.gov/sites/default/release-files/796172/prog4826.pdf))
 
-The supplied nearby quote finished at **$4.633 per bushel**, up **16½ cents**, or **3.7%**, from November 27. That comparison crosses the nearby contract roll from December to March. March itself was near **$4.63** on November 27, so the same-contract board was nearly unchanged. New-crop December 2027 was about **$4.903**, down roughly **0.8 cent** from $4.91 on November 27. ([Total Farm Marketing, *Daily Market Summary*, November 27, 2026](https://www.totalfarmmarketing.com/tfm-daily-market-summary-11-27-2026/); [Farmbucks, *CBOT December 2027 Corn Futures*, December 4, 2026](https://farmbucks.com/futures/grain-oilseeds/corn?contract=ZCZ27)) ([totalfarmmarketing.com](https://www.totalfarmmarketing.com/tfm-daily-market-summary-11-27-2026/?utm_source=openai))
-
-At the December 3 settlement, March-to-May carry was **9¾ cents** and March-to-July carry was **17½ cents**. December 2027 stood 27½ cents above March. That is carry, but not enough by itself to justify open-ended storage. ([USDA AMS, *Nebraska Daily Elevator Grain Bids*, December 3, 2026](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-03/1369525/ams_3225_01684.pdf)) ([mymarketnews.ams.usda.gov](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-03/1369525/ams_3225_01684.pdf))
+The supplied nearby quote finished at **$4.487 per bushel**, up **4.3 cents**, or **1.0%**, for the week. New-crop December 2027 was about **$4.80**, down **8¾ cents** from its December 4 settlement of $4.8875. December 2027 stands about **31¼ cents above nearby**. March-to-May carry was **10 cents** and March-to-July carry was **18 cents** at the December 10 close. ([USDA AMS, *Nebraska Daily Elevator Grain Bids*, December 10, 2026](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf); [Barchart, *Corn Dec ’27*, December 4, 2026](https://tateandlyle.websol.barchart.com/?0=news&1_selected=futureQuote&module=futureDetail&region=US&symbol=ZCZ27)) ([mymarketnews.ams.usda.gov](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf))
 
 ## The week in one page
 
-- **The crop regime did not tighten, and the 16½-cent nearby gain overstates the board’s weekly improvement.** Most of that move came from rolling the nearby reference from December into higher-priced March. March and December 2027 were essentially flat for the week.
-- **Cash corn improved for real.** Eastern and central Nebraska country averages rose roughly **12 cents** from November 25 to December 3. Selected processor bids remained much stronger than country elevators. ([mymarketnews.ams.usda.gov](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-11-25/1368015/ams_3225_01680.pdf))
-- **Ethanol demand supplied the best new fundamental evidence.** October fuel-alcohol use reached **482.2 million bushels**. September-October use totaled **926.9 million bushels**, 1.8% above last year—essentially matching USDA’s projected full-year increase.
-- **Exports remain useful but not strong enough to erase the year-over-year hole.** Weekly sales were **1.325 million metric tons**. Commitments reached 1.280 billion bushels, down 27% from last year but 3% above the five-year average.
-- **Verdict:** This week made it slightly easier to raise the average sale price because cash bids improved and ethanol demand held up. The board did not deliver a true 16½-cent same-contract rally. Sell the strong cash buyer; do not pay storage for the privilege of holding an inverse.
+- **USDA added 100 million bushels to carryout.** The increase came entirely from a lower export forecast. The December report reversed November’s tightening and put projected stocks back above 1.8 billion bushels.
+- **Nearby still paid you 4¼ cents.** It finished at $4.487 despite the bearish WASDE. That is a pricing opportunity on stored 2026 corn, not a reason to stay long and cheer.
+- **New-crop did not pay.** December 2027 fell 8¾ cents to about $4.80. Use that board selectively where it covers breakeven, but this was not a new-crop rally.
+- **Basis firmed while cash prices fell.** Eastern Nebraska improved about six cents to **48–32 under March**. Central basis improved one to two cents to **44–20 under**. The weaker board still took roughly 12–16 cents out of average cash prices.
+- **Ethanol supplied the week’s strongest demand offset.** Production increased to 1.142 million barrels per day while national stocks fell more than 1 million barrels. That supports the Nebraska plant bid.
+- **Verdict:** This week made it harder to raise the expected average price on 2027 corn, but easier to act on stored 2026 corn. USDA weakened the demand balance sheet. The nearby board still gave you 4¼ cents. Get an increment sold.
 
-| Exposure | Current signal | Weekly change | Marketing read |
-|---|---|---|---|
-| Stored 2026 corn | March $4.633 | Same-contract nearly flat | Price futures where the cash bid covers breakeven |
-| Strong processor basis | Roughly 3–13 under March | Cash bids firmer | Sell cash or set basis |
-| Eastern country basis | 54–38 under March | Cash up despite contract roll | Keep basis open only if the bin pays |
-| Storage | 9¾ cents Mar–May | Modest carry | Require contracted basis appreciation |
-| 2027 production | December near $4.90 | Down about 0.8 cent | Modest early pricing only where it covers breakeven |
-
-## 1. The nearby screen jumped because the contract rolled
-
-**Status: RESOLVE**
-
-**What happened**
-
-December corn approached delivery and March became nearby. The continuous quote therefore moved from $4.468 on November 27 to $4.633 on December 4. March corn itself was already near $4.63 on November 27.
-
-That distinction matters. The market did not add a new 16½-cent premium for lower yield or stronger demand. It moved the nearby reference into a contract carrying December corn by roughly 16 cents.
-
-**Why it matters for a long-corn producer**
-
-Your cash buyer is now bidding against March. A basis that suddenly looks 15 cents more negative may be economically unchanged after accounting for the roll. Compare cash prices and use the same futures month before deciding the buyer weakened.
-
-**What to do with it**
-
-**Stored 2026 corn:** Use March for futures pricing. Do not congratulate yourself on a 16½-cent rally that largely came from changing contract months.
-
-**2027 corn:** December near $4.90 remains a usable early-pricing level where it covers a realistic breakeven. It did not improve this week, so there is no reason to increase sales merely because the nearby ticker rolled.
-
-**Watch next**
-
-The December 10 WASDE can adjust demand and world production. USDA will not publish its final national yield and production estimate until January 12. ([USDA WAOB, *2026 WASDE Release Schedule*, May 2026](https://esmis.nal.usda.gov/sites/default/release-files/795899/wasde0526_0.pdf)) ([esmis.nal.usda.gov](https://esmis.nal.usda.gov/sites/default/release-files/795899/wasde0526_0.pdf?utm_source=openai#page=6))
-
----
-
-## 2. Cash bids rose, but storage still does not pay at the strongest plants
+## 1. USDA cut exports and rebuilt the carryout
 
 **Status: UPDATE**
 
 **What happened**
 
-From November 25 to December 3, USDA’s eastern Nebraska average cash bid increased from **$4.0719 to $4.1911**, a gain of 11.9 cents. Central Nebraska increased from **$4.2090 to $4.3260**, up 11.7 cents. Current quoted basis was **54 to 38 under March** in the east and **45 to 22 under** in central Nebraska. The apparently wider basis mostly reflects the move from December to March futures. ([USDA AMS, *Nebraska Daily Elevator Grain Bids*, November 25 and December 3, 2026](https://mymarketnews.ams.usda.gov/viewReport/3225)) ([mymarketnews.ams.usda.gov](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-11-25/1368015/ams_3225_01680.pdf))
+December WASDE lowered corn exports **100 million bushels**, from 3.275 billion to **3.175 billion**. USDA said September-November shipments were more than 200 million bushels behind last year. With production, feed and ethanol use unchanged, ending stocks increased from 1.758 billion to **1.858 billion bushels**. That exceeded the roughly 1.775-billion-bushel trade expectation. ([USDA WAOB, *WASDE-678*, December 10, 2026](https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf); [CME Group, *Corn Futures Hit Lowest Since June 29 After December WASDE*, December 10, 2026](https://www.cmegroup.com/videos/2026/12/10/corn-futures-hit-lowest-since-june-29-after-december-wasde-12-1.html)) ([usda.gov](https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf))
 
-Selected processors remained stronger. ADM Columbus posted about **$4.60** for December 1–7 delivery versus **$4.55 for March**. Cargill Blair was about **$4.52 December** and **$4.57 March**. Green Plains Central City posted **$4.52 December and January** and $4.54 for February. ([Farmbucks, *ADM Nebraska Cash Bids*, December 4, 2026](https://farmbucks.com/grain-prices/adm/nebraska); [AGSIST, *Blair Cash Bids*, December 3, 2026](https://agsist.com/cash-bids/nebraska/blair); [Farmbucks, *Green Plains Cash Bids*, December 3, 2026](https://farmbucks.com/grain-prices/green-plains)) ([farmbucks.com](https://farmbucks.com/grain-prices/adm/nebraska?utm_source=openai))
+Weekly sales confirmed the problem without showing a collapse. Net sales were **950,817 metric tons**, or 37.4 million bushels. Total commitments reached **33.46 million tons**, or 1.317 billion bushels—41% of USDA’s new forecast, but still 27% behind last year. ([USDA FAS, *Weekly Export Sales*, released December 10, 2026](https://fas.usda.gov/data); [Daily Commodity Wire, *USDA Weekly Export Sales*, December 10, 2026](https://dailycommoditywire.com/export-sales)) ([fas.usda.gov](https://fas.usda.gov/data?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))
 
 **Why it matters for a long-corn producer**
 
-Columbus is inverted by about five cents from spot to March. Blair offers only five cents of gross cash carry. Central City offers zero to two cents through February. Those buyers are not paying you to store.
+November’s smaller-crop story remains valid, but the demand side gave back all of November’s 91-million-bushel carryout reduction and then some. Buyers again have enough projected supply to wait. The market does not need to ration corn.
 
 **What to do with it**
 
-Sell or set basis against the stronger processor. At 38 to 54 under in eastern country bids, setting March futures separately and waiting on basis can still make sense if your storage cost works. Compare freight before giving away 30 or 40 cents.
+**Stored 2026 corn:** Use nearby strength to price an increment. Do not hold every bushel for January merely because the final yield might change.
+
+**2027 production:** Treat the next December rally as a selling opportunity. The December balance sheet reduced the odds that old-crop tightness will pull new-crop higher by itself.
 
 **Watch next**
 
-Year-end delivery needs can create short-lived plant premiums. A spot bid above the deferred cash curve is an offer, not a long-term forecast.
+Watch weekly shipments, not just bookings. The January 12 crop estimate can change supply; export performance must improve to change demand.
 
 ---
 
-## 3. Actual ethanol grind matched USDA’s demand assumption
+## 2. Nearby rallied while December 2027 lost ground
+
+**Status: UPDATE**
+
+**What happened**
+
+The supplied nearby contract gained **4.3 cents** to $4.487. December 2027 finished near **$4.80**, down 8¾ cents for the week. The contracts are giving different instructions.
+
+The bearish WASDE knocked March to **$4.465** on December 10. The supplied Friday quote recovered about 2¼ cents from that settlement, leaving nearby positive for the full week. December 2027 did not recover its weekly loss. ([USDA AMS, *Nebraska Daily Elevator Grain Bids*, December 10, 2026](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf)) ([mymarketnews.ams.usda.gov](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf))
+
+**Why it matters**
+
+The nearby tape says the market did not extend Thursday’s bearish reaction into an unchecked selloff. For stored corn, that is enough: the board paid you this week.
+
+The $4.80 December 2027 quote is not storage carry on 2026 corn. It is the price for producing another crop. Do not hold spot corn for a year to capture that spread.
+
+**What to do with it**
+
+Sell or hedge some stored corn against nearby. On 2027 production, make only modest early sales where $4.80 covers a realistic cost of production. Otherwise, prepare offers above the market rather than chasing an eight-cent break.
+
+---
+
+## 3. Basis improved, but the board took more out of the cash price
+
+**Status: UPDATE**
+
+Eastern Nebraska basis improved from **54–38 under** on December 3 to **48–32 under March** on December 10. Central Nebraska moved from **45–22 under** to **44–20 under**. Average cash prices nevertheless declined from $4.191 to **$4.072** in the east and from $4.326 to **$4.167** in central Nebraska because March futures fell 18½ cents between the two USDA reports. ([USDA AMS, *Nebraska Daily Elevator Grain Bids*, December 3 and December 10, 2026](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf)) ([mymarketnews.ams.usda.gov](https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-03/1369525/ams_3225_01684.pdf))
+
+Processor opportunities remained delivery-slot specific. ADM Columbus posted a short December 9–13 slot near **$4.56**, versus about $4.48 for the remainder of December and March. Cargill Blair routes were around **$4.39–$4.42** for December. Shop the buyer and the delivery channel. ([Farmbucks, *ADM Nebraska Cash Bids*, December 9, 2026](https://farmbucks.com/grain-prices/adm/nebraska); [AGSIST, *Blair Cash Bids*, December 10, 2026](https://agsist.com/cash-bids/nebraska/blair)) ([farmbucks.com](https://farmbucks.com/grain-prices/adm/nebraska?utm_source=openai))
+
+**What to do with it**
+
+Sell the short processor premium. At 32 to 48 under in eastern country bids, consider setting March futures and retaining basis only if the bin can cover ownership.
+
+March-to-May carry is just **10 cents**. Do not store on carry alone. Require a contracted cash spread or a realistic basis target.
+
+---
+
+## 4. Strong ethanol disappearance supports the plant bid
 
 **Status: CONFIRM**
 
-**What happened**
+Ethanol production increased 10,000 barrels per day to **1.142 million** for the week ended December 4. Midwest production rose to **1.081 million**. National stocks fell **1.065 million barrels to 23.992 million**, while Midwest stocks dropped 1.044 million to **9.072 million**. ([EIA, *Weekly Ethanol Plant Production* and *Stocks of Fuel Ethanol*, released December 9, 2026](https://www.eia.gov/dnav/pet/PET_PNP_WPRODE_S1_4.htm)) ([eia.gov](https://www.eia.gov/dnav/pet/PET_PNP_WPRODE_S1_4.htm))
 
-USDA reported **482.217 million bushels** of corn used for fuel alcohol in October, up 8% from September and 2% from October 2025. Revised September-October use totaled **926.935 million bushels**, 1.8% above the same period last year. USDA’s full-year ethanol-use forecast of 5.650 billion bushels is also 1.8% above 2025/26. The actual grind is therefore tracking the forecast almost exactly. ([USDA NASS, *Grain Crushings and Co-Products Production*, December 1, 2026](https://esmis.nal.usda.gov/sites/default/release-files/796176/cagc1226.pdf); [USDA WAOB, *WASDE-677*, November 10, 2026](https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf)) ([esmis.nal.usda.gov](https://esmis.nal.usda.gov/sites/default/release-files/796176/cagc1226.pdf))
+That is constructive for the Nebraska corn bid. RBOB fell **7.3 cents per gallon** and natural gas rose **36.8 cents per MMBtu** on the supplied tape, but plants continued to run and inventories cleared.
 
-Weekly production then rose 13,000 barrels per day to **1.142 million**, while Midwest output increased to **1.084 million**. National ethanol stocks declined about 200,000 barrels to **25.1 million**. Strong production with a small stock draw supports the local plant bid. ([EIA, *Weekly Petroleum Status Report*, released December 2, 2026](https://www.eia.gov/petroleum/supply/weekly/)) ([ir.eia.gov](https://ir.eia.gov/secure/wpsr/overview.pdf?Key-Pair-Id=K2J9IGUATNWQ7B&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pci5laWEuZ292L3NlY3VyZS93cHNyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTY4MjYwMDB9LCJEYXRlR3JlYXRlclRoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjIyNTQwMH19fV19&Signature=PrYYcYdxw1Fk7KX1YaZeTisNDtKAiSwlPa97K2~KPWN2Eyi~IRF9H6X~Vq5KedaSNfHZxeHWJXpDQS2sx53aVgbNXoK5YGU4M~sJMW7H8WOKXtb0YzCQODw0qvVi2HoTAvd2E2M3zeh-Cstx7xEZ2rpJU9MN-0rVpI1IhRqlF-bnH-jEUY9wq6B~5Ag-rLiRaQsWdDeh5FHx6JfDcwTtbMjpTS8ISJIYwmUcIVf83dxDXILgexp1TSHnCA0~JKCAofnNhW0Gg926ghOvP9iNLf3nnjWcGkUBuzQ0t6yv5VgoMItu1UhdYWEDUcKZx00dkgz0~9LySqWtgWl62ZspqA#page=4))
-
-**What to do with it**
-
-Reward firm ethanol-plant basis. Do not assume strong grind will force plants to improve an already strong spot bid. October demand confirms USDA’s number; it does not yet justify raising it.
-
-EPA’s comment period on fully reallocating an additional **770 million RINs** from 2025 small-refinery exemptions closes December 4. No final rule has been issued, so there is no policy-driven marketing change yet. ([EPA, *Proposed Reallocation of Additional 2025 Small Refinery Exemptions*, October 2026](https://www.epa.gov/newsreleases/while-iowa-administrator-zeldin-proposes-100-reallocation-additional-2025-small)) ([epa.gov](https://www.epa.gov/newsreleases/while-iowa-administrator-zeldin-proposes-100-reallocation-additional-2025-small?utm_source=openai))
+Reward a firm plant bid. Strong grind supports basis; it does not erase the 100 million bushels USDA added to national carryout.
 
 ---
 
-## 4. Exports support the floor but still trail USDA’s year-over-year assumption
+## 5. Year-round E15 moved closer, but it is not law
 
-**Status: UPDATE**
+**Status: NEW**
 
-Corn net sales for the week ended November 26 totaled **1.325 million metric tons**, or 52.2 million bushels. Commitments reached **32.51 million tons**, or 1.280 billion bushels—39% of USDA’s annual forecast. That is 3% above the five-year average pace but still 27% behind last year. Cumulative shipments were 15.10 million tons. ([USDA FAS, *Weekly Export Sales*, released December 3, 2026](https://fas-prod.azureedge.us/data/weekly-export-sales-12032026); [Daily Commodity Wire, *USDA Weekly Export Sales*, December 3, 2026](https://dailycommoditywire.com/export-sales)) ([fas-prod.azureedge.us](https://fas-prod.azureedge.us/data/weekly-export-sales-12032026?utm_source=openai))
+Negotiated farm-bill text released December 6 would permanently authorize nationwide year-round E15. On December 10, the House adopted the rule for considering H.R. 11270 by **404–17**, setting up a final House vote on December 11. The Senate and presidential steps would still remain. ([Senate Agriculture Committee, *Agricultural Act of 2026: Farm Bill 2.0*, December 6, 2026](https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20); [Office of the House Clerk, *Roll Call 353*, December 10, 2026](https://clerk.house.gov/evs/2026/roll353)) ([agriculture.senate.gov](https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20?utm_source=openai))
 
-The bookings are adequate. The year-over-year deficit remains much larger than the roughly 4½% decline built into USDA’s 3.275-billion-bushel export forecast.
-
-Use an export-driven bounce to set futures. Do not hold bins fully open on commitments alone. The next question is whether USDA changes exports on December 10.
+If enacted, year-round E15 would be constructive for long-run ethanol demand and Nebraska basis. It does not change today’s bid yet. Do not price corn on legislation that has not completed the process.
 
 ## The crop you still have to market
 
-**Stored 2026 corn:** Sell the strong processor. At weak country basis, use March for the futures leg and retain basis only when the bin can earn a measurable return.
+**Stored 2026 corn:** The board gave you 4¼ cents. Sell an increment, especially against a processor premium. At weak country basis, set futures separately and make the bin earn the remaining basis risk.
 
-**Unpriced 2027 production:** December near $4.90 is still the relevant board. Consider modest early pricing where it covers breakeven. Keep flexibility for insurance and production risk.
+**Unpriced 2027 production:** December near $4.80 is down for the week. Price modestly only where it covers breakeven. Use the next rebound to add sales; do not wait for the old-crop balance sheet to create scarcity.
 
 ## Bottom line
 
-The continuous nearby quote gained **16½ cents**, but most of that was the December-to-March roll. The real improvement was in cash: country averages rose about 12 cents, and strong processors continued to pay for nearby corn.
+USDA added **100 million bushels** to carryout because exports are not moving fast enough. That is the week’s controlling change.
 
-Sell spot corn into an inverse or a five-cent cash carry. At deeply under country bids, set futures separately and wait on basis only when storage math works.
+Nearby still gained **4.3 cents to $4.487**. The board paid stored corn. Get some sold. Take the strong processor slot, separate futures from poor country basis, and do not pay storage for ten cents of March-to-May carry.
 
-The next decisive event is the **December 10 WASDE**. Ethanol is tracking USDA’s forecast. Exports are respectable but still have a year-over-year hole. Cover the breakeven. Keep farming.
+The next major supply decision is January 12. Until then, exports must prove USDA wrong. Cover the breakeven. Keep farming.

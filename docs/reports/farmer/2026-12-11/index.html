@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Farmer Corn Brief</title><style>
+:root { color-scheme:light; --navy:#2c3331; --navy-2:#5a6360; --ink:#1e2422;
+  --muted:#5a6360; --line:#d4cfc4; --panel:#e7e4dc; --paper:#fffdf8; --accent:#b33c28; }
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Zilla+Slab:wght@600;700&display=swap");
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:1.25rem; }
+body { margin:0; color:var(--ink); background:#f6f3ec;
+  font:16px/1.58 "Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+.page-shell { width:min(1500px,100%); margin:0 auto; padding:1.5rem;
+  display:grid; grid-template-columns:235px minmax(0,1120px); gap:2rem; align-items:start; }
+.report-nav { position:sticky; top:1.5rem; max-height:calc(100vh - 3rem); overflow:auto;
+  border-top:5px solid var(--navy); background:var(--paper); box-shadow:0 5px 20px #18324814;
+  padding:1rem 1rem 1.1rem; font-size:.87rem; }
+.report-nav-title { margin:0 0 .65rem; color:var(--navy); font:700 1.05rem/1.25 "Zilla Slab",Georgia,serif; }
+.report-nav ul { margin:0; padding:0; list-style:none; }
+.report-nav li { margin:.25rem 0; }
+.report-nav li ul { border-left:2px solid #dce6ed; margin:.35rem 0 .55rem .25rem; padding-left:.7rem; }
+.report-nav a { color:#405466; text-decoration:none; }
+.report-nav a:hover { color:var(--navy-2); text-decoration:underline; }
+main { min-width:0; background:var(--paper); border-top:7px solid var(--navy);
+  box-shadow:0 8px 30px #18324817; padding:3rem 3.5rem 5rem; }
+h1,h2,h3,h4 { color:var(--ink); font-family:"Zilla Slab",Georgia,serif; line-height:1.2; }
+h1 { margin:0; font-size:2.55rem; letter-spacing:-.025em; }
+h2 { margin-top:2.25em; padding-bottom:.35rem; border-bottom:3px solid var(--navy); font-size:1.75rem; }
+h3 { margin-top:1.8em; font-size:1.32rem; }
+h4 { font-size:1.08rem; }
+a { color:#b33c28; text-underline-offset:2px; }
+.report-meta { margin:1rem 0 1.35rem; padding:.85rem 1rem; background:var(--panel);
+  border-left:4px solid var(--navy-2); color:#40505e; }
+.report-meta span { display:block; }
+.commodity-tape { margin:.2rem 0 1.5rem; }
+.commodity-tape-caption { margin:.15rem 0 .55rem; color:var(--muted); font-size:.88rem; }
+.section-jump-list { columns:2; padding:1rem 1.25rem 1rem 2.25rem; background:var(--panel); border-radius:4px; }
+.strategy-narrative-links { margin:.8rem 0 1.8rem; padding:1rem 1.25rem; background:var(--panel); border-radius:4px; }
+.strategy-narrative-links ul { margin:0; padding-left:1.25rem; }
+.strategy-narrative-links li { margin:.3rem 0; }
+.return-badge { display:inline-block; margin-left:.35rem; padding:.13rem .48rem; border-radius:999px;
+  font:700 .78rem/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; vertical-align:.12em; }
+.category-return { font-size:.76rem; }
+.table-wrap { overflow-x:auto; max-width:100%; margin:1rem 0 1.7rem; border:1px solid var(--line); border-radius:5px; }
+table { border-collapse:collapse; width:100%; margin:0; font-size:.9rem; font-variant-numeric:tabular-nums; }
+th,td { border-bottom:1px solid var(--line); padding:.53rem .62rem; text-align:right; vertical-align:top; white-space:nowrap; }
+th:first-child,td:first-child { text-align:left; }
+table:not(.sortable) { table-layout:fixed; }
+table:not(.sortable) th, table:not(.sortable) td {
+  white-space:normal; text-align:left; overflow-wrap:anywhere; word-break:break-word;
+}
+th { background:#2c3331; color:#fffdf8; position:sticky; top:0; z-index:1; font-weight:700; }
+th.sortable-heading { cursor:pointer; user-select:none; }
+th.sortable-heading:hover { background:#3a423e; }
+th.sortable-heading::after { content:" ↕"; color:#718696; font-size:.78em; }
+th.sort-asc::after { content:" ↑"; color:var(--navy); }
+th.sort-desc::after { content:" ↓"; color:var(--navy); }
+tbody tr:hover td { box-shadow:inset 0 0 0 999px #ffffff26; }
+tbody tr:last-child td { border-bottom:0; }
+td.text { text-align:left; }
+td.missing { color:var(--muted); }
+blockquote { border-left:4px solid var(--accent); margin-left:0; padding:.65rem 1rem; background:#f6f3ec; }
+code { background:var(--panel); padding:.1rem .25rem; }
+img { display:block; max-width:100%; height:auto; margin:1rem auto 1.7rem; }
+.metadata { color:var(--muted); margin-top:-.6rem; }
+.good {color:#3f5c4a}.bad {color:#8c2e1e}
+.rank-change-up { color:#3f5c4a; font-weight:800; }
+.rank-change-down { color:#8c2e1e; font-weight:800; }
+@media (max-width:1050px) {
+  .page-shell { display:block; padding:0; }
+  .report-nav { position:relative; top:0; max-height:none; border-top:0; border-bottom:4px solid var(--navy);
+    box-shadow:none; padding:.75rem 1rem; }
+  .report-nav ul { display:flex; flex-wrap:wrap; gap:.15rem 1rem; }
+  .report-nav li ul { display:none; }
+  main { box-shadow:none; border-top:0; }
+}
+@media (max-width:700px) {
+  main { padding:2rem 1rem 4rem; } h1{font-size:2rem} h2{font-size:1.45rem}
+  table{font-size:.8rem} th,td{padding:.44rem .5rem} .section-jump-list{columns:1}
+}
+@media print { body{background:#fff}.page-shell{display:block;padding:0}.report-nav{display:none}main{box-shadow:none;border:0;padding:0} }
+</style><style>
+:root { --site-navy:#1e2422; --site-blue:#5a6360; --site-gold:#c9a24a;
+  --site-ink:#1e2422; --site-muted:#5a6360; --site-line:#d4cfc4; --site-paper:#fffdf8;
+  --site-panel:#e7e4dc; --site-header:#fffdf8; }
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Zilla+Slab:wght@600;700&display=swap");
+.public-site-header { position:relative; z-index:20; color:var(--site-ink); background:var(--site-header);
+  border-bottom:1px solid var(--site-line); box-shadow:0 1px 8px #1832480d; }
+.public-site-header-inner { width:min(1500px,100%); min-height:60px; margin:0 auto;
+  padding:.55rem 1.5rem; display:flex; align-items:center; justify-content:space-between; gap:1.5rem; }
+.public-site-brand { color:#1e2422 !important;
+  font:700 1.15rem/1.2 "Zilla Slab",Georgia,serif;
+  text-decoration:none; letter-spacing:.015em; }
+.public-site-nav { display:flex; align-items:center; gap:.25rem; flex-wrap:wrap; }
+.public-site-nav a { color:#526879 !important; padding:.45rem .68rem; border-radius:4px;
+  font:700 .78rem/1.2 "Source Sans 3",sans-serif; letter-spacing:.12em; text-transform:uppercase; text-decoration:none; }
+.public-site-nav a:hover,.public-site-nav a[aria-current="page"] { color:#b33c28 !important;
+  background:#e7e4dc; }
+.public-page-body { margin:0; color:var(--site-ink); background:#f6f3ec;
+  font:16px/1.62 "Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+.public-page { width:min(1040px,calc(100% - 2rem)); min-height:calc(100vh - 60px); margin:0 auto;
+  padding:3rem clamp(1.25rem,4vw,4rem) 5rem; background:var(--site-paper);
+  box-shadow:0 8px 30px #18324814; }
+.public-page h1,.public-page h2,.public-page h3 { color:var(--site-navy);
+  font-family:"Zilla Slab",Georgia,serif; line-height:1.2; }
+.public-page h1 { margin:.15rem 0 1rem; font-size:clamp(2.05rem,5vw,3.25rem);
+  font-weight:500; letter-spacing:-.025em; }
+.public-page h2 { margin-top:2.2rem; padding-bottom:.35rem; border-bottom:2px solid var(--site-line); }
+.public-page a { color:#b33c28; text-underline-offset:2px; }
+.public-site-header + .page-shell { padding-top:1.25rem; }
+.public-site-header + .page-shell main { border-top:1px solid var(--site-line); }
+.public-site-header + .page-shell main > h1 { color:#1e2422;
+  font-family:"Zilla Slab",Georgia,serif;
+  font-size:clamp(2rem,4vw,2.75rem); font-weight:500; letter-spacing:-.035em; }
+.public-site-header + .page-shell .report-nav { border-top:2px solid #9fb7c7; }
+.site-eyebrow { margin:0; color:var(--site-blue); font-size:.77rem; font-weight:800;
+  letter-spacing:.13em; text-transform:uppercase; }
+.site-lede { max-width:740px; color:#40505e; font-size:1.13rem; }
+.report-list { list-style:none; margin:2rem 0 0; padding:0; border-top:1px solid var(--site-line); }
+.report-group { margin-top:2.5rem; }
+.report-group h2 { margin:0; padding-bottom:.45rem; color:var(--site-navy);
+  border-bottom:2px solid var(--site-line); font:700 1.45rem/1.2 "Zilla Slab",Georgia,serif; }
+.report-group .report-list { margin-top:0; }
+.report-list li { display:flex; align-items:center; gap:.75rem; border-bottom:1px solid var(--site-line); }
+.report-list .report-list-link { min-width:0; flex:1; display:grid;
+  grid-template-columns:minmax(190px,1fr) minmax(150px,.8fr) auto;
+  gap:1rem; align-items:center; padding:1rem .2rem; color:inherit; text-decoration:none; }
+.report-list li:hover { background:var(--site-panel); }
+.report-list strong { color:var(--site-navy); font:700 1.06rem/1.3 "Zilla Slab",Georgia,serif; }
+.report-list span { color:var(--site-muted); font-size:.9rem; }
+.site-badge { display:inline-block; justify-self:end; padding:.18rem .5rem; border-radius:2px;
+  color:#fffdf8 !important; background:#b33c28; font-size:.72rem !important; font-weight:800; text-transform:uppercase; }
+.site-badge-warning { color:#754b05 !important; background:#fff0c9; }
+.index-week { margin-top:2.5rem; }
+.index-week > h2 { margin-bottom:.3rem; }
+.index-report { margin:1.25rem 0 2rem; padding:1.1rem 1.25rem; border:1px solid var(--site-line);
+  border-radius:5px; background:#fbfcfd; }
+.index-report-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; }
+.index-report h3 { margin:0 0 .8rem; font-size:1.22rem; }
+.index-report h4 { margin:1rem 0 .35rem; color:var(--site-blue); font-size:.82rem;
+  letter-spacing:.09em; text-transform:uppercase; }
+.index-links { margin:.35rem 0 .6rem; padding-left:1.3rem; }
+.index-links li { margin:.35rem 0; }
+.topic-directory { margin-top:3.5rem; padding-top:.5rem; border-top:4px solid var(--site-gold); }
+.topic-group { margin-top:2.5rem; }
+.topic-section { margin:1.35rem 0; }
+.topic-section h3 { margin-bottom:.4rem; }
+.topic-links { list-style:none; margin:.35rem 0 0; padding:0; }
+.topic-links li { padding:.65rem 0; border-bottom:1px solid var(--site-line); }
+.topic-links span { display:block; margin-top:.15rem; color:var(--site-muted); font-size:.82rem; }
+.index-empty { color:var(--site-muted); font-style:italic; }
+.report-downloads { display:flex; align-items:center; gap:.42rem; flex-wrap:wrap; margin:.8rem 0 1.35rem; }
+.report-downloads-compact { flex:0 0 auto; margin:0; }
+.report-download-label { margin-right:.15rem; color:var(--site-muted); font-size:.78rem; font-weight:600; }
+.download-button { display:inline-flex; align-items:center; justify-content:center; min-width:3.25rem;
+  padding:.36rem .62rem; border:1px solid #b7c8d3; border-radius:4px; color:#315b75 !important;
+  background:#fff; font:600 .76rem/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  letter-spacing:.025em; text-decoration:none !important; }
+.download-button:hover { border-color:#7193a8; background:#edf4f7; }
+.report-list-actions { padding-right:.2rem; }
+.public-site-footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--site-line);
+  color:var(--site-muted); font-size:.84rem; }
+@media (max-width:700px) {
+  .public-site-header-inner { align-items:flex-start; flex-direction:column; gap:.45rem; }
+  .public-site-nav { margin-left:-.7rem; }
+  .public-page { width:100%; }
+  .report-list li { display:block; padding-bottom:.8rem; }
+  .report-list .report-list-link { grid-template-columns:1fr; gap:.2rem; padding-bottom:.45rem; }
+  .report-list-actions { padding:0 .2rem; }
+  .index-report-heading { display:block; }
+  .report-downloads-compact { margin:.2rem 0 .8rem; }
+  .site-badge { justify-self:start; margin-top:.25rem; }
+}
+</style></head><body><header class="public-site-header"><div class="public-site-header-inner"><a class="public-site-brand" href="../../../">Ethanol Strategy Digest</a><nav aria-label="Website navigation" class="public-site-nav"><a href="../../../">Latest report</a><a href="../../../news/">News &amp; Earnings</a><a aria-current="page" href="../../../reports/">Past reports</a><a href="../../../about/">About</a><a href="../../../methodology/">Methodology</a></nav></div></header><div class="page-shell"><nav aria-label="Report navigation" class="report-nav"><p class="report-nav-title">In this report</p><ul><li><a href="#week-of-december-11-2026">Week of December 11, 2026</a></li><li><a href="#where-we-are">Where we are</a></li><li><a href="#the-week-in-one-page">The week in one page</a></li><li><a href="#1-usda-cut-exports-and-rebuilt-the-carryout">1. USDA cut exports and rebuilt the carryout</a></li><li><a href="#2-nearby-rallied-while-december-2027-lost-ground">2. Nearby rallied while December 2027 lost ground</a></li><li><a href="#3-basis-improved-but-the-board-took-more-out-of-the-cash-price">3. Basis improved, but the board took more out of the cash price</a></li><li><a href="#4-strong-ethanol-disappearance-supports-the-plant-bid">4. Strong ethanol disappearance supports the plant bid</a></li><li><a href="#5-year-round-e15-moved-closer-but-it-is-not-law">5. Year-round E15 moved closer, but it is not law</a></li><li><a href="#the-crop-you-still-have-to-market">The crop you still have to market</a></li><li><a href="#bottom-line">Bottom line</a></li></ul></nav><main id="main-content"><h1 id="farmer-corn-brief">Farmer Corn Brief</h1><div aria-label="Download Farmer Corn Brief for December 11, 2026" class="report-downloads report-downloads-page"><span class="report-download-label">Download report</span><a class="download-button" download="" href="Farmer%20Corn%20Brief-2026-12-11.pdf">PDF</a><a class="download-button" download="" href="Farmer%20Corn%20Brief-2026-12-11.html">HTML</a></div>
+<h2 id="week-of-december-11-2026">Week of December 11, 2026</h2>
+<div class="report-meta"><span><strong>Week of December 11, 2026</strong></span><span>Nearby corn: $4.487/bu (+$0.043 (+1.0%) week)</span><span>Narrative created: December 11, 2026</span></div>
+<div class="commodity-tape"><p class="commodity-tape-caption">Nearby futures from Yahoo Finance. Nearby corn is the market's current perception of yield and demand risk.</p><div class="table-wrap"><table><thead><tr><th>Contract</th><th>Last</th><th>Week change</th><th>As of</th></tr></thead><tbody><tr><td>Nearby corn</td><td>$4.487/bu</td><td>+$0.043 (+1.0%)</td><td>December 11, 2026</td></tr><tr><td>RBOB gasoline</td><td>$2.391/gal</td><td>-0.073 (-3.0%)</td><td>December 11, 2026</td></tr><tr><td>Henry Hub</td><td>$3.952/MMBtu</td><td>+0.368 (+10.3%)</td><td>December 11, 2026</td></tr></tbody></table></div></div>
+<h2 id="where-we-are">Where we are</h2>
+<p>USDA’s December balance sheet is now the controlling corn regime. Production remains <strong>15.893 billion bushels at 179.6 bushels per acre</strong>, but projected 2026/27 exports fell <strong>100 million bushels to 3.175 billion</strong>. Ending stocks increased by the same amount to <strong>1.858 billion bushels</strong>, an <strong>11.5% stocks-to-use ratio</strong>. Ethanol use remained at 5.650 billion bushels. Nebraska remains estimated at <strong>184 bushels per acre and 1.768 billion bushels</strong>. (<a href="https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf">USDA WAOB, <em>WASDE-678</em>, December 10, 2026</a>; <a href="https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf">USDA NASS, <em>Crop Production</em>, November 10, 2026</a>) (<a href="https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf">usda.gov</a>)</p>
+<p>Harvest is over for marketing purposes. USDA’s final weekly report put Nebraska at <strong>96% harvested</strong> and the 18 reporting states at <strong>97%</strong> as of November 29. The next national production decision comes with the January 12 annual Crop Production Summary. (<a href="https://esmis.nal.usda.gov/sites/default/release-files/796172/prog4826.pdf">USDA NASS, <em>Crop Progress</em>, November 30, 2026</a>) (<a href="https://esmis.nal.usda.gov/sites/default/release-files/796172/prog4826.pdf">esmis.nal.usda.gov</a>)</p>
+<p>The supplied nearby quote finished at <strong>$4.487 per bushel</strong>, up <strong>4.3 cents</strong>, or <strong>1.0%</strong>, for the week. New-crop December 2027 was about <strong>$4.80</strong>, down <strong>8¾ cents</strong> from its December 4 settlement of $4.8875. December 2027 stands about <strong>31¼ cents above nearby</strong>. March-to-May carry was <strong>10 cents</strong> and March-to-July carry was <strong>18 cents</strong> at the December 10 close. (<a href="https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf">USDA AMS, <em>Nebraska Daily Elevator Grain Bids</em>, December 10, 2026</a>; <a href="https://tateandlyle.websol.barchart.com/?0=news&amp;1_selected=futureQuote&amp;module=futureDetail&amp;region=US&amp;symbol=ZCZ27">Barchart, <em>Corn Dec ’27</em>, December 4, 2026</a>) (<a href="https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf">mymarketnews.ams.usda.gov</a>)</p>
+<h2 id="the-week-in-one-page">The week in one page</h2>
+<ul>
+<li><strong>USDA added 100 million bushels to carryout.</strong> The increase came entirely from a lower export forecast. The December report reversed November’s tightening and put projected stocks back above 1.8 billion bushels.</li>
+<li><strong>Nearby still paid you 4¼ cents.</strong> It finished at $4.487 despite the bearish WASDE. That is a pricing opportunity on stored 2026 corn, not a reason to stay long and cheer.</li>
+<li><strong>New-crop did not pay.</strong> December 2027 fell 8¾ cents to about $4.80. Use that board selectively where it covers breakeven, but this was not a new-crop rally.</li>
+<li><strong>Basis firmed while cash prices fell.</strong> Eastern Nebraska improved about six cents to <strong>48–32 under March</strong>. Central basis improved one to two cents to <strong>44–20 under</strong>. The weaker board still took roughly 12–16 cents out of average cash prices.</li>
+<li><strong>Ethanol supplied the week’s strongest demand offset.</strong> Production increased to 1.142 million barrels per day while national stocks fell more than 1 million barrels. That supports the Nebraska plant bid.</li>
+<li><strong>Verdict:</strong> This week made it harder to raise the expected average price on 2027 corn, but easier to act on stored 2026 corn. USDA weakened the demand balance sheet. The nearby board still gave you 4¼ cents. Get an increment sold.</li>
+</ul>
+<h2 id="1-usda-cut-exports-and-rebuilt-the-carryout">1. USDA cut exports and rebuilt the carryout</h2>
+<p><strong>What happened</strong></p>
+<p>December WASDE lowered corn exports <strong>100 million bushels</strong>, from 3.275 billion to <strong>3.175 billion</strong>. USDA said September-November shipments were more than 200 million bushels behind last year. With production, feed and ethanol use unchanged, ending stocks increased from 1.758 billion to <strong>1.858 billion bushels</strong>. That exceeded the roughly 1.775-billion-bushel trade expectation. (<a href="https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf">USDA WAOB, <em>WASDE-678</em>, December 10, 2026</a>; <a href="https://www.cmegroup.com/videos/2026/12/10/corn-futures-hit-lowest-since-june-29-after-december-wasde-12-1.html">CME Group, <em>Corn Futures Hit Lowest Since June 29 After December WASDE</em>, December 10, 2026</a>) (<a href="https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf">usda.gov</a>)</p>
+<p>Weekly sales confirmed the problem without showing a collapse. Net sales were <strong>950,817 metric tons</strong>, or 37.4 million bushels. Total commitments reached <strong>33.46 million tons</strong>, or 1.317 billion bushels—41% of USDA’s new forecast, but still 27% behind last year. (<a href="https://fas.usda.gov/data">USDA FAS, <em>Weekly Export Sales</em>, released December 10, 2026</a>; <a href="https://dailycommoditywire.com/export-sales">Daily Commodity Wire, <em>USDA Weekly Export Sales</em>, December 10, 2026</a>) (<a href="https://fas.usda.gov/data?trk=article-ssr-frontend-pulse_little-text-block&amp;utm_source=openai">fas.usda.gov</a>)</p>
+<p><strong>Why it matters for a long-corn producer</strong></p>
+<p>November’s smaller-crop story remains valid, but the demand side gave back all of November’s 91-million-bushel carryout reduction and then some. Buyers again have enough projected supply to wait. The market does not need to ration corn.</p>
+<p><strong>What to do with it</strong></p>
+<p><strong>Stored 2026 corn:</strong> Use nearby strength to price an increment. Do not hold every bushel for January merely because the final yield might change.</p>
+<p><strong>2027 production:</strong> Treat the next December rally as a selling opportunity. The December balance sheet reduced the odds that old-crop tightness will pull new-crop higher by itself.</p>
+<p><strong>Watch next</strong></p>
+<p>Watch weekly shipments, not just bookings. The January 12 crop estimate can change supply; export performance must improve to change demand.</p>
+<hr/>
+<h2 id="2-nearby-rallied-while-december-2027-lost-ground">2. Nearby rallied while December 2027 lost ground</h2>
+<p><strong>What happened</strong></p>
+<p>The supplied nearby contract gained <strong>4.3 cents</strong> to $4.487. December 2027 finished near <strong>$4.80</strong>, down 8¾ cents for the week. The contracts are giving different instructions.</p>
+<p>The bearish WASDE knocked March to <strong>$4.465</strong> on December 10. The supplied Friday quote recovered about 2¼ cents from that settlement, leaving nearby positive for the full week. December 2027 did not recover its weekly loss. (<a href="https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf">USDA AMS, <em>Nebraska Daily Elevator Grain Bids</em>, December 10, 2026</a>) (<a href="https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf">mymarketnews.ams.usda.gov</a>)</p>
+<p><strong>Why it matters</strong></p>
+<p>The nearby tape says the market did not extend Thursday’s bearish reaction into an unchecked selloff. For stored corn, that is enough: the board paid you this week.</p>
+<p>The $4.80 December 2027 quote is not storage carry on 2026 corn. It is the price for producing another crop. Do not hold spot corn for a year to capture that spread.</p>
+<p><strong>What to do with it</strong></p>
+<p>Sell or hedge some stored corn against nearby. On 2027 production, make only modest early sales where $4.80 covers a realistic cost of production. Otherwise, prepare offers above the market rather than chasing an eight-cent break.</p>
+<hr/>
+<h2 id="3-basis-improved-but-the-board-took-more-out-of-the-cash-price">3. Basis improved, but the board took more out of the cash price</h2>
+<p>Eastern Nebraska basis improved from <strong>54–38 under</strong> on December 3 to <strong>48–32 under March</strong> on December 10. Central Nebraska moved from <strong>45–22 under</strong> to <strong>44–20 under</strong>. Average cash prices nevertheless declined from $4.191 to <strong>$4.072</strong> in the east and from $4.326 to <strong>$4.167</strong> in central Nebraska because March futures fell 18½ cents between the two USDA reports. (<a href="https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-10/1371142/ams_3225_01689.pdf">USDA AMS, <em>Nebraska Daily Elevator Grain Bids</em>, December 3 and December 10, 2026</a>) (<a href="https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3225/2026-12-03/1369525/ams_3225_01684.pdf">mymarketnews.ams.usda.gov</a>)</p>
+<p>Processor opportunities remained delivery-slot specific. ADM Columbus posted a short December 9–13 slot near <strong>$4.56</strong>, versus about $4.48 for the remainder of December and March. Cargill Blair routes were around <strong>$4.39–$4.42</strong> for December. Shop the buyer and the delivery channel. (<a href="https://farmbucks.com/grain-prices/adm/nebraska">Farmbucks, <em>ADM Nebraska Cash Bids</em>, December 9, 2026</a>; <a href="https://agsist.com/cash-bids/nebraska/blair">AGSIST, <em>Blair Cash Bids</em>, December 10, 2026</a>) (<a href="https://farmbucks.com/grain-prices/adm/nebraska?utm_source=openai">farmbucks.com</a>)</p>
+<p><strong>What to do with it</strong></p>
+<p>Sell the short processor premium. At 32 to 48 under in eastern country bids, consider setting March futures and retaining basis only if the bin can cover ownership.</p>
+<p>March-to-May carry is just <strong>10 cents</strong>. Do not store on carry alone. Require a contracted cash spread or a realistic basis target.</p>
+<hr/>
+<h2 id="4-strong-ethanol-disappearance-supports-the-plant-bid">4. Strong ethanol disappearance supports the plant bid</h2>
+<p>Ethanol production increased 10,000 barrels per day to <strong>1.142 million</strong> for the week ended December 4. Midwest production rose to <strong>1.081 million</strong>. National stocks fell <strong>1.065 million barrels to 23.992 million</strong>, while Midwest stocks dropped 1.044 million to <strong>9.072 million</strong>. (<a href="https://www.eia.gov/dnav/pet/PET_PNP_WPRODE_S1_4.htm">EIA, <em>Weekly Ethanol Plant Production</em> and <em>Stocks of Fuel Ethanol</em>, released December 9, 2026</a>) (<a href="https://www.eia.gov/dnav/pet/PET_PNP_WPRODE_S1_4.htm">eia.gov</a>)</p>
+<p>That is constructive for the Nebraska corn bid. RBOB fell <strong>7.3 cents per gallon</strong> and natural gas rose <strong>36.8 cents per MMBtu</strong> on the supplied tape, but plants continued to run and inventories cleared.</p>
+<p>Reward a firm plant bid. Strong grind supports basis; it does not erase the 100 million bushels USDA added to national carryout.</p>
+<hr/>
+<h2 id="5-year-round-e15-moved-closer-but-it-is-not-law">5. Year-round E15 moved closer, but it is not law</h2>
+<p>Negotiated farm-bill text released December 6 would permanently authorize nationwide year-round E15. On December 10, the House adopted the rule for considering H.R. 11270 by <strong>404–17</strong>, setting up a final House vote on December 11. The Senate and presidential steps would still remain. (<a href="https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20">Senate Agriculture Committee, <em>Agricultural Act of 2026: Farm Bill 2.0</em>, December 6, 2026</a>; <a href="https://clerk.house.gov/evs/2026/roll353">Office of the House Clerk, <em>Roll Call 353</em>, December 10, 2026</a>) (<a href="https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20?utm_source=openai">agriculture.senate.gov</a>)</p>
+<p>If enacted, year-round E15 would be constructive for long-run ethanol demand and Nebraska basis. It does not change today’s bid yet. Do not price corn on legislation that has not completed the process.</p>
+<h2 id="the-crop-you-still-have-to-market">The crop you still have to market</h2>
+<p><strong>Stored 2026 corn:</strong> The board gave you 4¼ cents. Sell an increment, especially against a processor premium. At weak country basis, set futures separately and make the bin earn the remaining basis risk.</p>
+<p><strong>Unpriced 2027 production:</strong> December near $4.80 is down for the week. Price modestly only where it covers breakeven. Use the next rebound to add sales; do not wait for the old-crop balance sheet to create scarcity.</p>
+<h2 id="bottom-line">Bottom line</h2>
+<p>USDA added <strong>100 million bushels</strong> to carryout because exports are not moving fast enough. That is the week’s controlling change.</p>
+<p>Nearby still gained <strong>4.3 cents to $4.487</strong>. The board paid stored corn. Get some sold. Take the strong processor slot, separate futures from poor country basis, and do not pay storage for ten cents of March-to-May carry.</p>
+<p>The next major supply decision is January 12. Until then, exports must prove USDA wrong. Cover the breakeven. Keep farming.</p></main></div><script>
+document.querySelectorAll('table.sortable').forEach((table) => {
+  table.querySelectorAll('th[data-column]').forEach((heading) => {
+    heading.addEventListener('click', () => {
+      const index = Number(heading.dataset.column);
+      const numeric = heading.dataset.type === 'number';
+      const descending = heading.classList.contains('sort-asc');
+      table.querySelectorAll('th').forEach((item) => item.classList.remove('sort-asc','sort-desc'));
+      heading.classList.add(descending ? 'sort-desc' : 'sort-asc');
+      const rows = Array.from(table.tBodies[0].rows);
+      rows.sort((left, right) => {
+        const a = left.cells[index].dataset.sort || '';
+        const b = right.cells[index].dataset.sort || '';
+        const result = numeric ? ((Number(a) || 0) - (Number(b) || 0)) : a.localeCompare(b);
+        return descending ? -result : result;
+      });
+      rows.forEach((row) => table.tBodies[0].appendChild(row));
+    });
+  });
+});
+</script></body></html>
