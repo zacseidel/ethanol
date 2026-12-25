@@ -53,28 +53,28 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-12",
-    "checked_at": "2026-12-18T03:03:09Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:16Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-12",
     "next_check_date": null,
     "next_date_status": "confirmed",
     "next_date_source": "Google Finance"
   },
   "BAYRY": {
-    "checked_at": "2026-12-18T03:03:12Z",
-    "checked_for_date": "2026-12-17"
+    "checked_at": "2026-12-25T03:47:19Z",
+    "checked_for_date": "2026-12-24"
   },
   "BASFY": {
-    "checked_at": "2026-12-18T03:03:15Z",
-    "checked_for_date": "2026-12-17"
+    "checked_at": "2026-12-25T03:47:22Z",
+    "checked_for_date": "2026-12-24"
   },
   "NTR": {
     "last_report_date": "2026-11-05",
     "summary": "Nutrien increased year-to-date share repurchases by 36%, accelerating buybacks to $75 million per month in Q3 and Q4, returning $1.3 billion total to shareholders via dividends and buybacks. Since Q4 2024, portfolio divestitures generated $1 billion in gross proceeds, while recurring free cash flow grew by approximately $1 billion.",
     "at_a_glance_checked_at": "2026-12-04T11:58:33Z",
     "at_a_glance_scope": "reported",
-    "checked_at": "2026-12-18T03:03:18Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:25Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-05",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -179,16 +179,16 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-05",
-    "checked_at": "2026-12-18T03:03:21Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:28Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-05",
     "next_check_date": null,
     "next_date_status": "confirmed",
     "next_date_source": "Google Finance"
   },
   "YARIY": {
-    "checked_at": "2026-12-18T03:03:24Z",
-    "checked_for_date": "2026-12-17"
+    "checked_at": "2026-12-25T03:47:31Z",
+    "checked_for_date": "2026-12-24"
   },
   "MOS": {
     "last_report_date": "2026-11-04",
@@ -244,8 +244,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-04",
-    "checked_at": "2026-12-18T03:03:27Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:34Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-04",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -305,8 +305,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-25",
-    "checked_at": "2026-12-18T03:03:30Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:37Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-25",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -427,8 +427,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-29",
-    "checked_at": "2026-12-18T03:03:33Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:40Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-29",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -484,8 +484,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-20",
-    "checked_at": "2026-12-18T03:03:36Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:43Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-20",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -545,8 +545,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-03",
-    "checked_at": "2026-12-18T03:03:39Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:46Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-03",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -602,8 +602,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-29",
-    "checked_at": "2026-12-18T03:03:42Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:49Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-29",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -720,8 +720,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-22",
-    "checked_at": "2026-12-18T03:03:46Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:52Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-22",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -781,8 +781,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-05",
-    "checked_at": "2026-12-18T03:03:49Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:55Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-05",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -842,16 +842,16 @@
       }
     ],
     "at_a_glance_report_date": "2026-09-02",
-    "checked_at": "2026-12-18T03:03:52Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:47:57Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-08-26",
     "next_check_date": "2026-08-05",
     "next_date_status": "tentative",
     "next_date_source": "estimated from last earnings"
   },
   "NVZMY": {
-    "checked_at": "2026-12-18T03:03:55Z",
-    "checked_for_date": "2026-12-17"
+    "checked_at": "2026-12-25T03:48:00Z",
+    "checked_for_date": "2026-12-24"
   },
   "INGR": {
     "last_report_date": "2026-11-05",
@@ -907,8 +907,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-05",
-    "checked_at": "2026-12-18T03:03:58Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:03Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-05",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -968,8 +968,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-29",
-    "checked_at": "2026-12-18T03:04:01Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:06Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-29",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1025,8 +1025,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-16",
-    "checked_at": "2026-12-18T03:04:04Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:09Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-16",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1086,8 +1086,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-10",
-    "checked_at": "2026-12-18T03:04:07Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:12Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-10",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1147,8 +1147,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-03",
-    "checked_at": "2026-12-18T03:04:10Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:15Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-03",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1208,8 +1208,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-28",
-    "checked_at": "2026-12-18T03:04:13Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:18Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-03",
     "next_check_date": "2026-10-13",
     "next_date_status": "tentative",
@@ -1269,8 +1269,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-28",
-    "checked_at": "2026-12-18T03:04:16Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:21Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-28",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1330,8 +1330,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-03",
-    "checked_at": "2026-12-18T03:04:19Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:24Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-03",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1391,8 +1391,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-08-04",
-    "checked_at": "2026-12-18T03:04:22Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:27Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-02",
     "next_check_date": "2026-10-12",
     "next_date_status": "tentative",
@@ -1456,8 +1456,8 @@
     "next_date_status": "confirmed",
     "next_date_source": "Google Finance",
     "next_check_date": null,
-    "checked_at": "2026-12-18T03:04:25Z",
-    "checked_for_date": "2026-12-17"
+    "checked_at": "2026-12-25T03:48:30Z",
+    "checked_for_date": "2026-12-24"
   },
   "MUSA": {
     "last_report_date": "2026-10-29",
@@ -1513,16 +1513,16 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-29",
-    "checked_at": "2026-12-18T03:04:28Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:33Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-29",
     "next_check_date": null,
     "next_date_status": "confirmed",
     "next_date_source": "Google Finance"
   },
   "NTOIY": {
-    "checked_at": "2026-12-18T03:04:32Z",
-    "checked_for_date": "2026-12-17"
+    "checked_at": "2026-12-25T03:48:36Z",
+    "checked_for_date": "2026-12-24"
   },
   "CVX": {
     "last_report_date": "2026-10-30",
@@ -1578,8 +1578,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-30",
-    "checked_at": "2026-12-18T03:04:35Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:39Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-30",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1639,8 +1639,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-08-17",
-    "checked_at": "2026-12-18T03:04:38Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:42Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-15",
     "next_check_date": "2026-10-25",
     "next_date_status": "tentative",
@@ -1696,8 +1696,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-11-12",
-    "checked_at": "2026-12-18T03:04:41Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:45Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-11-10",
     "next_check_date": "2026-10-20",
     "next_date_status": "tentative",
@@ -1757,8 +1757,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-22",
-    "checked_at": "2026-12-18T03:04:44Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:48Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-22",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1814,8 +1814,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-21",
-    "checked_at": "2026-12-18T03:04:47Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:51Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-21",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1826,8 +1826,8 @@
     "summary": "CPKC delivered strong Q3 results, with revenues reaching CAD 4.2 billion and volumes growing 6% YoY. Core adjusted diluted EPS rose 16% to $1.28, despite higher fuel prices creating a 190 basis point headwind that pushed the core adjusted operating ratio up 120 basis points to 61.9%.",
     "at_a_glance_checked_at": "2026-12-04T12:00:28Z",
     "at_a_glance_scope": "reported",
-    "checked_at": "2026-12-18T03:04:50Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:54Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-28",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1932,8 +1932,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-29",
-    "checked_at": "2026-12-18T03:04:53Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:48:57Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-29",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -1993,8 +1993,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-29",
-    "checked_at": "2026-12-18T03:04:56Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:49:00Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-29",
     "next_check_date": null,
     "next_date_status": "confirmed",
@@ -2054,8 +2054,8 @@
       }
     ],
     "at_a_glance_report_date": "2026-10-26",
-    "checked_at": "2026-12-18T03:04:59Z",
-    "checked_for_date": "2026-12-17",
+    "checked_at": "2026-12-25T03:49:02Z",
+    "checked_for_date": "2026-12-24",
     "next_event_date": "2026-10-26",
     "next_check_date": null,
     "next_date_status": "confirmed",
